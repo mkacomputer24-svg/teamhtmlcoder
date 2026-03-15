@@ -1,0 +1,49 @@
+div{
+
+    background-image: url(islamic.jpg.webp) ;
+    width: 300px;
+    height: 280px;
+    margin: auto;
+    margin-top: 250px;
+    margin-bottom: 50px;
+    padding: 5%;
+    padding-top: 1%;
+    border-radius: 5%;
+    
+}
+
+.dd{
+    text-decoration: none;
+    text-align: right;
+    margin-top: -34px;
+    margin-right: 40px;
+    display: block;
+    color: #ffffff;
+
+}
+
+input{
+    display: block;
+    margin: auto;
+    padding: 5px;
+    width: 200px;
+    border-radius: 5px;
+    border: none;
+   
+}
+
+input.hh{
+    display: block;
+    margin: auto;
+    padding: 5px;
+    width: 100px;
+    border-radius: 5px;
+    border: none;
+     font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+     background-color: rgb(140, 250, 213);
+}
+
+p{
+    margin-left: 35px;
+}
+
